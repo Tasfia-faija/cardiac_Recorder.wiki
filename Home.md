@@ -8,3 +8,4 @@ This is a benificial application to every human to keep record of his/her systol
 1.  Each record is absolutely editable.
 1.  If required, user can delete a record at any time.
 1.  Records are kept in sorted order by date and time.
+
