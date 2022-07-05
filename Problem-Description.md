@@ -24,4 +24,4 @@ It is a blood pressure recording app. It helps a user to measure systolic pressu
 * Comment.Only the comment field may be left blank for a measurement.
 
 
-### # Normal pressures are systolic between 90 and 140 and diastolic between 60 and 90.
+###  Normal pressures are systolic between 90 and 140 and diastolic between 60 and 90.
